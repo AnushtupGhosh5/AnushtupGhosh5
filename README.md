@@ -1,65 +1,60 @@
-<h1 align="center">Hi, I'm Anushtup Ghosh 👋</h1>
-<h3 align="center">Deep Learning • Backend Developer • Tech Explorer</h3>
+# Anushtup Ghosh
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=435&lines=Backend+Developer+%7C+DL+Learner;Flask+%7C+Express+%7C+Node.js;PyTorch+%7C+TensorFlow+%7C+NumPy;React+%7C+Next.js+%7C+Tailwind" alt="Typing SVG" />
-</p>
+**Applied AI Research · Computer Vision · Robotics · Software Engineering**
 
----
+Undergraduate researcher at Jadavpur University, working at the intersection of deep learning, computer vision and intelligent engineering systems. My interests include efficient neural architectures, medical image analysis, autonomous perception and reproducible machine learning.
 
-### 🧠 Currently Diving Deep Into
-
-- 📚 **Deep Learning** with PyTorch & TensorFlow  
-- 🧪 Neural networks, CNNs, backpropagation & optimization  
-- 🤖 Applied AI for real-world systems  
-- 📊 Experimenting with NumPy, pandas, scikit-learn  
-- 🧼 Writing clean, modular, production-level Python code
+[Portfolio](https://anushtup.com) · [LinkedIn](https://www.linkedin.com/in/anushtup-ghosh-criptiv/) · [Email](mailto:anushtupghosh5@gmail.com)
 
 ---
 
-### 🛠️ Tech Stack
+## Research & engineering
 
-#### 💻 Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+- **CMATER Laboratory, Jadavpur University** — Undergraduate research under Prof. Ram Sarkar, focusing on deep learning architectures and medical image analysis.
+- **Scientific machine learning** — Structural crack localization using machine learning under Prof. Sreoshi Das.
+- **Computer vision engineering** — Previously worked on sports video analytics, multi-object tracking and human pose estimation at Yukin AI.
+- **Robotics** — Autonomous UAV perception, edge inference and mobile robotic systems.
 
-#### ⚙️ Backend & API
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+## Selected work
 
-#### 🧠 AI / ML / DL
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+| Project | Focus |
+| --- | --- |
+| Medical image classification | Disagreement-aware mixture-of-experts, adaptive routing and comparative evaluation of neural architectures. |
+| Computational pathology | Nuclei instance segmentation and classification; reproducible training and evaluation workflows. |
+| Autonomous UAV perception | Saliency-based candidate discovery and feature matching on embedded AI hardware. |
+| VanCure | IMU-based machine learning for Parkinson's screening research. |
+| MusePilot | AI-assisted music creation, MIDI editing and generative audio workflows. |
 
-#### 🖼️ Frontend
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+Additional projects and research code are available in my [repositories](https://github.com/AnushtupGhosh5?tab=repositories).
 
-#### 🧰 Tools & Platforms
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code)
+## Selected honors
 
+| Recognition | Event |
+| --- | --- |
+| Best Paper Award | Research conference, IIT Patna · 2026 |
+| TDK Partner Award | Hult Prize Japan Nationals · 2026 |
+| Outstanding Presentation Award | Tokyo Global Innovation Challenge · 2025 |
+| Top 10 finalist | Red Bull Basement Japan |
+| First Prize | Jadavpur University Hack N Pitch |
+| Finalist | IIT Bombay Techfest Geo-AI |
+| Winner | Syrotech MVP Hackathon |
+
+## Technical toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Programming | Python, C++, Java, JavaScript, TypeScript, SQL |
+| Deep learning & vision | PyTorch, TensorFlow, Keras, OpenCV, Torchvision, ONNX |
+| ML engineering | Docker, Linux, GPU-accelerated training, experiment evaluation |
+| Software engineering | FastAPI, Flask, Node.js, Express, React, Next.js |
+| Embedded AI | Raspberry Pi, ESP32, Hailo |
+
+## Research interests
+
+Efficient deep learning · Mixture-of-experts · Parameter-efficient learning · Computer vision · Robotics perception · Scientific machine learning
+
+I am open to research collaborations and internship opportunities in applied AI, computer vision, robotics and machine learning engineering.
 
 ---
 
-### 🌐 Connect with Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/anushtup-ghosh-criptiv/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" /></a>
-  <a href="mailto:anushtupghosh5@gmail.com"><img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail" /></a>
-</p>
-
----
-
-<p align="center">
-  🚀 Focused on Learning • Building in Silence • Coding with Clarity
-</p>
+[Website](https://anushtup.com) · [LinkedIn](https://www.linkedin.com/in/anushtup-ghosh-criptiv/) · [Contact](mailto:anushtupghosh5@gmail.com)
