@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080e1b"/><stop offset="1" stop-color="#142b39"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#64e9d4"/><stop offset="1" stop-color="#6588ff"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#92b6d0" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<g fill="none" stroke="#75dacd" stroke-width="1.4" opacity=".43"><path d="M850 78L950 45 1060 90 1135 55M850 78L925 155 1060 90 1110 180 1135 55M925 155L860 245 1020 252 1110 180 1170 240M950 45L925 155 1020 252 1060 90"/><circle cx="1060" cy="90" r="59" stroke-dasharray="4 7"/><circle cx="1060" cy="90" r="90" stroke-opacity=".28"/></g>
+<g fill="#85eddb"><circle cx="850" cy="78" r="5"/><circle cx="950" cy="45" r="4"/><circle cx="1060" cy="90" r="8"/><circle cx="1135" cy="55" r="4"/><circle cx="925" cy="155" r="6"/><circle cx="1110" cy="180" r="5"/><circle cx="860" cy="245" r="4"/><circle cx="1020" cy="252" r="5"/><circle cx="1170" cy="240" r="4"/></g>
+<rect x="58" y="51" width="39" height="4" rx="2" fill="url(#line)"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif"><text x="58" y="82" fill="#85eddb" font-size="14" letter-spacing="4">RESEARCH / ENGINEERING</text><text x="54" y="151" fill="#f0f6ff" font-size="61" font-weight="700" letter-spacing="-2">Anushtup Ghosh</text><text x="58" y="190" fill="#b6c9da" font-size="23">Applied AI · Computer Vision · Robotics</text><text x="58" y="246" fill="#8299af" font-size="15" letter-spacing="2">JADAVPUR UNIVERSITY  /  KOLKATA, INDIA</text></g>
+</svg>
